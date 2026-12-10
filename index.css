@@ -1,0 +1,355 @@
+body {
+    margin: 0 auto;
+    padding: 40px 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    min-width: 400px;
+    max-width :1200px;
+    background-color:#d6cbd6c7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+body > hr.header-line {
+    flex: none;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #cbbbc8;
+}
+footer {
+    margin-top: auto;
+    width: 100%;
+}
+footer li {
+    color: #3b3239;
+    font-size: 12px;
+    text-align: left;
+    margin-left: -20px;
+}
+.brand {
+    background-image: url("https://i.postimg.cc/rFgqNryG/tlodesktp.png");
+    min-height: 300px;
+    background-size: 100% auto;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 300px;
+    box-sizing: border-box;
+
+    padding-bottom: 18px;
+    border-bottom: 1px solid #cbbbc8;
+    margin-bottom: 25px;
+    border-top: 1px solid #cbbbc8;
+    
+}
+.brand > div {
+    margin-left: 43%;
+    max-width: 45%;
+    margin-right: 100px;
+}
+.brand h1 {
+    font-size: clamp(22px, 4vw, 34px);
+    line-height: 1.15;
+    margin-bottom: 30;
+}
+.brand h2 {
+    font-size: 16px;
+    font-weight: normal;
+    color: #3b3239;
+    margin: 8px 0 0 0;
+}
+.brand-badge {
+    position: absolute;
+    top: 20px;
+    right: 0;
+    margin: 0;
+    margin-right: 10px;
+    padding: 8px 14px;
+    border: 1px solid #cbbbc8;
+    border-radius: 8px;
+    color: #443044;
+    background-color: #F0E2E8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+h1 {
+    font-size: 34px;
+    color: #443044;
+    
+    }
+
+#input-btn {
+    background: #443044;
+    color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-size: 15px;
+    width: 100%;
+    height: 40px;
+    font-weight: bold;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    
+}
+#inci-input {
+    width: 100%;
+    min-height: 180px;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    background-color: #fffdfb;
+    border: 1px solid #F0E2E8;
+    color: #443044;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#lab-icon {
+    position: absolute;
+    width: 90px;
+    left: 28%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+   }
+
+#results {
+    color: #443044;
+    margin-left: 20px;
+   }
+
+#result-table {
+     display: none;
+     background-color :white;
+     color: #443044;
+     padding: 2px;
+     text-align: left;
+     border-radius: 12px;
+    
+}
+
+.container {
+    background: #F0E2E8;
+    border-top: 1px solid #cbbbc8;
+    padding: 5px 20px 10px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid #cbbbc8;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+    background-image: url("https://i.postimg.cc/3J3mJN8F/textfield-Desktop.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.container p {
+    align-self: flex-start;
+    margin-left: 12px;
+    text-align: left;
+    color: #3b3239;
+    
+}
+#description {
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: medium;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+#raport {
+    display: none;
+    background-color: #F0E2E8;
+    color: #443044;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin: 25px 0 15px;
+}
+#raport span {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.ingredient-card {
+    background-color: white;
+    color: #443044;
+    padding: 12px 16px;
+    border:1px solid #e2dce2;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    
+}
+.ingredient-card h3 {
+    margin: 0 0 10px 0;
+    padding-bottom: 10px;
+    width: fit-content;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+.ingredient-card div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.ingredient-card p {
+    margin: 0;
+}
+
+.category-icon {
+    font-size: 20px;
+    font-weight: bold;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.good {
+    color: black;
+    background-color: #7dcc61;
+}
+
+.warning {
+    color: black;
+    background-color: #f5f248;
+}
+
+.bad {
+    color: black;
+    background-color: #e27d87;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.header-line {
+    flex: 1;
+    border-bottom: 1px solid #cbbbc8;
+}
+.badge {
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.badge.good {
+    color: black;
+    background-color: #7dcc61;
+}
+
+.badge.warning {
+    color: black;
+    background-color: #f5f248;
+}
+
+.badge.bad {
+    color: black;
+    background-color: #e27d87;
+}
+#bottom {
+    font-size: 12px;
+    color: #443044;
+    text-align: center;
+}
+#contact{
+    color:white;
+    font-size: 15px;
+    text-align: right
+}
+#contact a {
+    color: #443044;
+}
+@media (max-width: 600px) {
+    body {
+        min-width: 0;
+        padding: 24px 15px;
+    }
+
+    .brand {
+        background-image: url("https://i.postimg.cc/xdydBTKM/tlo-MO.png");
+        background-size: 100% auto;
+        background-position: center -70px;
+        background-repeat: no-repeat;
+    
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 420px;
+        padding-top: 300px;
+        box-sizing: border-box;
+    }
+
+    #lab-icon {
+        position: absolute;
+        width: 80px;
+        top: 60px;
+        left: 54%;
+        transform: translate(-50%, -50%);
+        
+    }
+
+    .brand > div {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0 18px;
+        box-sizing: border-box;
+        text-align: center;
+        transform: translateY(-70px);
+    }
+
+    .brand h1 {
+        font-size: 30px;
+        font-style: bold;
+        line-height: 1.15;
+    
+        margin-bottom: 30px;
+        margin-top: -30px;
+    }
+
+    .brand h2 {
+        font-size: 18px;
+        line-height: 1.4;
+   
+    }
+
+    .brand-badge {
+        position: absolute;
+        right: 15px;
+        bottom: 12px;
+        top: auto;
+        margin: 0;
+        font-size: 11px;
+        padding: 7px 11px;
+        margin-bottom: 10px;
+    }
+    .badge {
+        margin-bottom: 15px;
+    }
+}

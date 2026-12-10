@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>INCI Checker – analizator składu kosmetyków</title>
+        <meta name="description" content="Sprawdź skład swoich kosmetyków online. INCI Checker analizuje listy INCI, rozpoznaje składniki i pomaga ocenić ich właściwości.">
+        <meta name="keywords" content="INCI Checker, analizator INCI, analiza składu kosmetyków, sprawdzanie składu kosmetyków, sprawdzanie INCI online, składniki kosmetyczne, baza INCI, szkodliwe składniki kosmetyków, bezpieczeństwo kosmetyków, analiza składników kosmetycznych">
+        <link rel="icon" type="image/png" href="kolba3.png">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+    <header class="brand">
+        <img src="kolba3.png" alt="Ikona kolby laboratoryjnej" id="lab-icon">
+        <div>
+        <h1>Analiza składu kosmetyku</h1> 
+        <h2> Sprawdź, czy składniki z INCI są bezpieczne dla Twojej skóry.</h2>
+        </div>
+        <span class="brand-badge">BEAUTY ANALYSIS</span>
+    </header>
+   <h2 id ="description">Nie wiesz, co kryje się w składzie Twoich kosmetyków? INCI Checker pomoże Ci go przeanalizować. <br>
+    Wklej listę składników kosmetyku, aby poznać ich właściwości i sprawdzić, które wymagają szczególnej uwagi.
+    Czytaj składy bardziej świadomie! <br>
+   </h2>
+    <div class= "container">
+        <p> Wprowadź listę składników INCI, aby otrzymać raport z analizy.</p>
+       <textarea id="inci-input" placeholder="Wklej listę składników INCI"></textarea>
+       <button id="input-btn">
+       <svg width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round">
+           <circle cx="11" cy="11" r="7"></circle>
+           <path d="m16 16 4 4"></path>
+       </svg>
+       ANALIZUJ SKŁAD
+   </button>
+    </div>
+    <div id="raport">
+        <span>RAPORT Z ANALIZY</span> 
+        <small>ZIDENTYFIKOWANE SKŁADNIKI</small>
+    </div>
+    </div>
+
+    <div id="results"></div>
+        <div id = "result-body"></div>
+        <hr class="header-line">
+
+        <p id=bottom>INCI CHECKER - TWÓJ PRZEWODNIK W ŚWIECIE KOSMETYKÓW </p>
+        <footer>
+        <ol>
+        <li>Baza koncentruje się na składnikach, które mogą mieć istotne znaczenie przy ocenie składu kosmetyków. Nie obejmuje wszystkich substancji stosowanych w kosmetyce. Zwykłe składniki pełniące przede wszystkim funkcje pomocnicze, np. nawilżające czy stabilizujące, mogą zostać pominięte, aby ułatwić identyfikację składników wymagających szczególnej uwagi.</li>
+        <li>Baza skupia się przede wszystkim na składnikach spotykanych w kosmetykach dostępnych na rynku Unii Europejskiej. Nie jest kompletnym wykazem wszystkich substancji stosowanych w kosmetykach na świecie.</li>
+        <li>Baza jest stale rozwijana i aktualizowana, jednak nie można zagwarantować, że zawiera wszystkie składniki mogące budzić wątpliwości. Brak ostrzeżenia o danym składniku nie oznacza automatycznie, że jest on odpowiedni dla każdego użytkownika lub każdego rodzaju skóry.</li>
+        <li>INCI Checker jest narzędziem informacyjnym i pomocniczym, które ma ułatwiać świadome wybory zakupowe. Wyniki analizy nie stanowią pełnej oceny bezpieczeństwa kosmetyku, nie potwierdzają jego zgodności z przepisami ani nie zastępują indywidualnej oceny produktu. Znaczenie składnika może zależeć m.in. od jego stężenia, rodzaju kosmetyku, sposobu i częstotliwości stosowania oraz pozostałych składników formulacji.    </li>
+        <li>Informacje zdrowotne: Program nie zastępuje porady lekarskiej ani dermatologicznej, nie służy do diagnozowania ani leczenia chorób skóry. W przypadku występowania problemów skórnych, reakcji alergicznych lub podrażnień należy skonsultować się z lekarzem.</li>
+        </ol>
+    </footer>
+       
+         <script src="inci-database.js"></script>
+        <script src="index.js"></script>
+        <p id ="contact"><a href="https://github.com/Kulka01/">Find me on GitHub</a> </p>
+    </body>
+</html>
