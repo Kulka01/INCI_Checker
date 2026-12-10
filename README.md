@@ -39,3 +39,5 @@ Project purpose
 This project is a practical way to develop my programming skills while exploring a subject I genuinely enjoy.
 
 It is continuously developed and improved as I learn more about both JavaScript and cosmetic ingredients.
+
+https://kulka01.github.io/INCI_Checker/
